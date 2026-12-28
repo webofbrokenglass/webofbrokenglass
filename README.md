@@ -1,31 +1,11 @@
-![Cinerama: O Cisma da Carne](Capa.png)
+<a href="https://cineramacorp-sketch.github.io/web-of-broken-glass/"><img src="solaris-capa.jpg" alt="Web of Broken Glass. Nascer é dívida. Morrer é parcela."></a>
 
-# Cinerama: O Cisma da Carne
+# Web of Broken Glass
 
-**Numa metrópole vertical onde nascer já é uma dívida, o corpo é a garantia.**
+Jogo de cartas roguelike, feito no Brasil para Android e PC.
 
-Os devedores são presos em lajes de ardósia e despertam na Malha de Vidro Partido, uma simulação bela por fora. Ali eles lutam para não perder a própria carne.
+Numa metrópole vertical onde nascer já é uma dívida, Solaris desce à **Malha de Vidro Partido** para livrar a mãe da cobrança que o pai deixou. Ela cai, acorda ao lado de Ícaro e desce de novo.
 
-## O jogo
+### [Conheça a história](https://cineramacorp-sketch.github.io/web-of-broken-glass/)  ·  [Teste a versão 0.20](https://github.com/cineramacorp-sketch/web-of-broken-glass/releases/latest)
 
-Arena online em terceira pessoa, com combate no estilo soulslike.
-
-- **6 contra 6.** Para vencer, seu time junta três lacres: luta, prova e chefe.
-- **Todos iguais.** As peças são as mesmas para todos, e aparência não dá vantagem.
-- **Goliath.** Um de cada time entra no portal para enfrentar um autômato de 7 metros.
-- **Zyron, Penhor Nº 7.** Ele vende próteses, ri da sua cara e segura a barriga quando recebe.
-
-## Quem luta
-
-| Facção | O que faz |
-|---|---|
-| **Câmara do Escambo** | Controla a água, a dívida e a sucata |
-| **Tribunais de Luz Fria** | Julgam e confiscam próteses |
-| **Sem-Face** | Trocam a carne por ferro para não serem cobrados |
-| **Escribas de Orin** | Guardam a memória da cidade no subsolo |
-
-## Testar o jogo
-
-Alfa em desenvolvimento, para Windows, feita em Godot.
-
-As próximas alfas e betas vão aparecer em **[Downloads](https://github.com/cineramacorp-sketch/cineramacorp-sketch/releases)**. Ainda não há nenhuma publicada.
+Os arquivos de teste têm senha, enviada em mensagem privada para quem foi convidado.
